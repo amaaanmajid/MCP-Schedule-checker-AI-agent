@@ -8,15 +8,6 @@ The bot can:
 
 ---
 
-## 📂 Project Structure
-
-mcpmeeting/
-│── calendar_server.py # MCP server exposing Google Calendar tools
-│── client.py # LLM client that talks to the server + GPT model
-│── setup_google_calendar.py # One-time setup for Google API credentials
-│── credentials.json # Your Google API OAuth credentials (downloaded)
-│── token.json # Generated after first authentication
-│── README.md # (this file)
 
 
 ##To run-
