@@ -12,7 +12,7 @@ The bot can:
 
 ##To run-
 1. First create your own credentials.json (for calendar) file from https://console.cloud.google.com/
-2. Get OpenAI API key
+2. Get OpenAI API key.
 3. set up .env file in this format-
 OPENAI_API_KEY=your key without quotes
 EMAIL_USER=your email id
