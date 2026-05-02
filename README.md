@@ -3,7 +3,7 @@
 This project is a **Multi-Agent MCP (Model Context Protocol) demo** that connects an LLM (like GPT-4) with your **Google Calendar**.  
 The bot can:
 - Check your availability on a given date or time.
-- Show your schedule for a specific day.
+- Show your schedule for a specific day
 - Help you decide if you can book a new meeting.
 
 ---
